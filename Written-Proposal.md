@@ -14,7 +14,6 @@ To create a locker with the capability to be locked/unlocked with a smartphone u
 * Decide on, and integrate a system that notifies users whether a locker is in use or not.
 * Disassemble locker, add arduino-powered lock into former lock's place.
 * Compile the codes of all components into one cohesive code on arduino.
-* 
 ### What makes this difficult?
 * Utilization and communication between a smartphone and arduino/arduino shields (at least from my experience building the app).
 * Sending in-app notifications based off an attempted break-in (vibrating sensor? light sensor?).
