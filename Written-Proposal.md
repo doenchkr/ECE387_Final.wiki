@@ -5,6 +5,7 @@ To create a locker with the capability to be locked/unlocked with a smartphone u
 * Send a notification to the user's phone and/or set off an alarm if someone tries to break into your locker.
 * LED and/or LCD display that lets you know if a locker is in use or not.
 * Dual factor authorization (combination of keypad with a code sent to your phone) would be cool.
+* Not sure about the pricing feasibility of learning this, but utilizing Miami Library's 3D Printer would be cool in order to make the lock.
 
 ### What Needs to be Done
 * Research best options between bluetooth, RFID/NFC and keyboard
