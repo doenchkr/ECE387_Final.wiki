@@ -12,3 +12,8 @@ In lab today I experimented with the RFID shield and the library it comes with. 
 ### April 13, 2019
 
 Today I successfully figured out how to make the source code connecting the RFID to the servo motor work. A link to the video can be found [here](https://youtu.be/1CKcl3nOYS8). I purchased a soldering kit, as well as a high powered, high torque servo motor. I have decided to change the scope of my project as well. My plan is to utilize the RFID card that comes with my servo as a "mock-up" Miami ID, which will allow my RFID card to work, and charge a user for using the locker in the same way that the parking garage charges by the hour. If I can successfully get this to work, then I will look into the possibility of smartphone compatibility, however this has its limitations given the iPhone limiting NFC to just apple pay.
+
+### May 2, 2019
+Attached below is an image of my circuit at its current state. My locker is built, and the lock is attached. I am currently running into an issue where the RFID shield was not being recognized, after working for weeks. Because of the cheap price, I ordered a second one, which should be here by Saturday.
+
+<img src="https://i.imgur.com/CnBGrkE.jpg" data-canonical-src="https://i.imgur.com/CnBGrkE.jpg" width="200" height="300" />
