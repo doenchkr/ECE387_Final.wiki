@@ -17,3 +17,6 @@ Today I successfully figured out how to make the source code connecting the RFID
 Attached below is an image of my circuit at its current state. My locker is built, and the lock is attached. I am currently running into an issue where the RFID shield was not being recognized, after working for weeks. Because of the cheap price, I ordered a second one, which should be here by Saturday.
 
 <img src="https://i.imgur.com/CnBGrkE.jpg" data-canonical-src="https://i.imgur.com/CnBGrkE.jpg" width="200" height="300" />
+
+###May 6, 2019
+Today was a major work day on my project. My biggest struggle was the power output required for all my components. I planned to have an LCD display as apart of my project, but the backlight proved to draw way too much current, and so for the time being I have decided to go with LEDs in order for commands to be given. A link to a video of the project can be seen [here](https://youtu.be/0-m_Qz95y7I). Currently I am working on the code for buttons that will allow the user to decide, when they return to the locker, if they'd like to check on their items/put something in/take something out or if they're ready to leave.
