@@ -20,3 +20,6 @@ Attached below is an image of my circuit at its current state. My locker is buil
 
 ### May 6, 2019
 Today was a major work day on my project. My biggest struggle was the power output required for all my components. I planned to have an LCD display as apart of my project, but the backlight proved to draw way too much current, and so for the time being I have decided to go with LEDs in order for commands to be given. A link to a video of the project can be seen [here](https://youtu.be/0-m_Qz95y7I). Currently I am working on the code for buttons that will allow the user to decide, when they return to the locker, if they'd like to check on their items/put something in/take something out or if they're ready to leave.
+
+### May 7, 2019
+I completed the buttons from yesterday. When the LED is lit green, it means the locker is vacant. When you scan your ID, the light will change from green to red. When you go to scan again, the red LED will flash, and then you will have a choice to press one button to take your stuff out of the locker, or press another to just check on your stuff or maybe put something else in.
