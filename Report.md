@@ -55,4 +55,11 @@ With all of this being said, with additional time and knowledge, I would likely 
 
 ## References
 
+[References](https://github.com/doenchkr/ECE387_Final/wiki/Websites-Used)
+
 ### Libraries
+
+* <Servo.h> (Built In)
+* <SPI.h> (Built In)
+* <RFID.h> (Found [here](https://github.com/miguelbalboa/rfid))
+* <LiquidCrystal.h> (Built In)
