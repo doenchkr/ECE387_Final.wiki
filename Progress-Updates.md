@@ -1,7 +1,7 @@
 This page will be updated every day that I work on the project, and include the updates I make along the way.
 
 ### March 7, 2019
-With the written proposal due in one week (March 15), I have begun to brainstorm different ideas for my project. Right now, the idea that is at the forefront of my mind is a customized locker, with an integrated app that sends you a notification with a passcode to unlock your locker, and when you type it in after your workout it unlocks your locker. I think it would be neat to utilize a bluetooth chip to communicate between the arduino and an android phone. Additionally, I think it would be cool to utilize the library's 3D printing station in order to print my lock out (if it is reasonably priced and the wait time is not too long).
+With the written proposal due in one week (March 15), I have begun to brainstorm different ideas for my project. Right now, the idea that is at the forefront of my mind is a customized locker, with a bluetooth chip to communicate between the arduino and an android phone. Additionally, I think it would be cool to utilize the library's 3D printing station in order to print my lock out (if it is reasonably priced and the wait time is not too long).
 
 ### March 13, 2019
 I just came up with an idea (based of Tim and Michael's midterm project) to maybe look into using an RFID/NFC shield in order to unlock the locker using an android smartphone, however I see that the limitations of this could include only being able to use android, as iPhone's RFID/NFC capability is limited only to apple pay.
@@ -23,3 +23,8 @@ Today was a major work day on my project. My biggest struggle was the power outp
 
 ### May 7, 2019
 I completed the buttons from yesterday. When the LED is lit green, it means the locker is vacant. When you scan your ID, the light will change from green to red. When you go to scan again, the red LED will flash, and then you will have a choice to press one button to take your stuff out of the locker, or press another to just check on your stuff or maybe put something else in.
+
+### May 10, 2019
+Today I completed my locker. I gave the LED a second shot, and ended up successfully implementing it after limiting the current going into it, as to not deplete the power going to the servo motor and RFID chip, as shown [here](https://youtu.be/xoz3yNdbUhA). I then began to disassemble it in order to reassemble it as apart of the locker, where I ran into the issue of (yet again) having the LCD display stop working. After laboring on it for about 3 hours, I finally managed to disassemble and reassemble it enough times until it began to work again.
+
+<img src="https://media.giphy.com/media/Ig4NEgbQ47gkqO7h9G/giphy.gif" data-canonical-src="https://media.giphy.com/media/Ig4NEgbQ47gkqO7h9G/giphy.gif" width="200" height="300" />
